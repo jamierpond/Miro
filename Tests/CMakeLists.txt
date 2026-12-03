@@ -74,3 +74,4 @@ nano_add_executable(MiroAttributeAllocationTests SOURCES
 target_link_libraries(MiroAttributeAllocationTests PRIVATE miro_warnings)
 
 add_subdirectory(Benchmark)
+add_subdirectory(LinkOrderRepro)

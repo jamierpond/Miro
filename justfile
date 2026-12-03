@@ -11,4 +11,5 @@ test: build
 
 # Show that a free reflectValue overload is used or skipped depending on link order.
 link-order-repro: build
-    Tests/LinkOrderRepro/run.sh {{build_directory}}
+    @echo "File without BinaryFormat.h linked first: $({{build_directory}}/Tests/LinkOrderRepro/LinkOrderHeaderlessFileFirst)"
+    @echo "File with BinaryFormat.h linked first:    $({{build_directory}}/Tests/LinkOrderRepro/LinkOrderHeaderFileFirst)"
